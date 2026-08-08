@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collège Privé Awéré | Grand Zia – Excellence & Discipline</title>
+  <meta name="description" content="Collège Privé Awéré à Grand Zia – Un établissement d'excellence pour la rentrée 2025. Discipline • Forge • Excellence. De la 6ème à la 3ème, offrez à votre enfant un cadre moderne, rigoureux et bienveillant. Inscriptions ouvertes.">
+  <meta name="keywords" content="Collège Privé Awéré, Grand Zia, Côte d'Ivoire, collège privé, école privée, BEPC, 6ème 5ème 4ème 3ème, inscription collège">
+  <meta name="author" content="Collège Privé Awéré">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Collège Privé Awéré | Grand Zia – Excellence & Discipline">
+  <meta property="og:description" content="Un nouvel établissement d'excellence ouvre ses portes à la rentrée 2025 à Grand Zia. Offrez à votre enfant un cadre d'apprentissage moderne, rigoureux et bienveillant.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=1200&auto=format&fit=crop">
+  <meta property="og:locale" content="fr_CI">
+  <!-- Favicon emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================
+       COLLÈGE PRIVÉ AWÉRÉ — Design System
+       Couleurs: #1B3A6B (primary), #C8E62B (accent)
+       Typo: Playfair Display (titres), Inter (corps)
+       Style: Premium • Épuré • Apple/Stripe/Notion
+       ========================================================= */
+
+    :root{
+      --primary:#1B3A6B;
+      --primary-dark:#0f2347;
+      --primary-light:#244b89;
+      --accent:#C8E62B;
+      --accent-hover:#b6d127;
+      --accent-soft:#f0f7d0;
+      --text:#1a1a1a;
+      --muted:#64748b;
+      --muted-2:#94a3b8;
+      --border:#e2e8f0;
+      --bg:#ffffff;
+      --bg-soft:#f8fafc;
+      --bg-tint:#f1f5f9;
+      --radius-xl:24px;
+      --radius-lg:18px;
+      --radius-md:14px;
+      --shadow-sm:0 4px 12px rgba(15,35,71,0.06);
+      --shadow-md:0 12px 32px rgba(15,35,71,0.08);
+      --shadow-lg:0 24px 48px rgba(15,35,71,0.12);
+      --shadow-accent:0 12px 24px rgba(200,230,43,0.25);
+      --nav-h:72px;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth; scroll-padding-top:var(--nav-h)}
+    body{
+      font-family:'Inter',system-ui,-apple-system,sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.65;
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
+    }
+    img{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+
+    /* ----- Typo ----- */
+    h1,h2,h3{font-family:'Playfair Display',serif; letter-spacing:-0.02em; line-height:1.1}
+    .eyebrow{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
+      color:var(--primary);
+      background:var(--accent-soft);
+      border:1px solid rgba(200,230,43,0.35);
+      padding:7px 12px; border-radius:999px;
+    }
+    .eyebrow.dark{
+      color:#fff; background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.15);
+      backdrop-filter:blur(8px);
+    }
+    .section-title{
+      font-size:clamp(30px,4vw,44px); font-weight:800; color:var(--primary);
+      margin:14px 0 12px;
+    }
+    .section-title.light{color:#fff}
+    .section-desc{
+      font-size:17px; color:var(--muted); max-width:640px; line-height:1.7
+    }
+    .section-desc.light{color:rgba(255,255,255,0.78)}
+
+    /* ----- Layout ----- */
+    .container{width:min(1180px,92vw); margin:0 auto}
+    section{padding:88px 0}
+    @media (max-width:768px){section{padding:64px 0}}
+
+    /* ----- Boutons ----- */
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      font-weight:600; font-size:15px; letter-spacing:-0.01em;
+      padding:14px 22px; border-radius:999px; border:1.5px solid transparent;
+      transition:all .25s ease; cursor:pointer; white-space:nowrap;
+    }
+    .btn-accent{
+      background:var(--accent); color:#0f1a2e; border-color:var(--accent);
+      box-shadow:var(--shadow-accent);
+    }
+    .btn-accent:hover{background:var(--accent-hover); transform:translateY(-1px); box-shadow:0 16px 32px rgba(200,230,43,0.32)}
+    .btn-ghost{
+      background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.18);
+      backdrop-filter:blur(10px);
+    }
+    .btn-ghost:hover{background:rgba(255,255,255,0.14); transform:translateY(-1px)}
+    .btn-dark{
+      background:var(--primary); color:#fff; border-color:var(--primary);
+    }
+    .btn-dark:hover{background:var(--primary-dark); transform:translateY(-1px)}
+    .btn-whatsapp{
+      background:#25D366; color:#fff; border-color:#25D366;
+      box-shadow:0 12px 24px rgba(37,211,102,0.28);
+    }
+    .btn-whatsapp:hover{background:#1ebe5b; transform:translateY(-1px)}
+
+    /* =========================================================
+       NAVBAR
+       ========================================================= */
+    .navbar{
+      position:sticky; top:0; z-index:50;
+      background:var(--primary);
+      border-bottom:1px solid rgba(255,255,255,0.08);
+      height:var(--nav-h);
+      display:flex; align-items:center;
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between; gap:24px;
+      height:100%;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+    }
+    .logo-box{
+      width:44px; height:44px; border-radius:12px;
+      background:#fff; color:var(--primary);
+      display:grid; place-items:center;
+      font-family:'Playfair Display',serif; font-weight:800; font-size:18px; letter-spacing:-0.04em;
+      box-shadow:0 4px 14px rgba(0,0,0,0.12);
+    }
+    .brand-text{line-height:1.1}
+    .brand-text strong{
+      display:block; font-family:'Playfair Display',serif; font-weight:800; font-size:16px; color:#fff; letter-spacing:-0.02em;
+    }
+    .brand-text span{
+      font-size:11px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.72)
+    }
+    .nav-links{
+      display:flex; align-items:center; gap:26px;
+    }
+    .nav-links a{
+      font-size:14px; font-weight:500; color:rgba(255,255,255,0.86);
+      position:relative; padding:6px 0;
+      transition:color .2s;
+    }
+    .nav-links a::after{
+      content:""; position:absolute; left:0; bottom:-2px; width:0; height:2px; background:var(--accent); border-radius:999px; transition:width .25s;
+    }
+    .nav-links a:hover{color:#fff}
+    .nav-links a:hover::after{width:100%}
+    .nav-cta{display:flex; align-items:center; gap:14px}
+    .phone-mini{
+      font-size:13px; font-weight:600; color:rgba(255,255,255,0.9); display:flex; align-items:center; gap:8px;
+    }
+    .phone-mini svg{opacity:0.9}
+    .burger{
+      display:none; width:44px; height:44px; border-radius:12px;
+      border:1px solid rgba(255,255,255,0.16); background:rgba(255,255,255,0.08);
+      align-items:center; justify-content:center; cursor:pointer;
+    }
+    .burger span, .burger span::before, .burger span::after{
+      display:block; width:18px; height:2px; background:#fff; border-radius:999px; position:relative; transition:all .25s;
+      content:"";
+    }
+    .burger span::before{position:absolute; top:-6px}
+    .burger span::after{position:absolute; top:6px}
+    .burger.active span{background:transparent}
+    .burger.active span::before{transform:rotate(45deg); top:0}
+    .burger.active span::after{transform:rotate(-45deg); top:0}
+
+    .mobile-menu{
+      display:none; position:absolute; top:var(--nav-h); left:0; right:0;
+      background:var(--primary-dark); border-top:1px solid rgba(255,255,255,0.08);
+      padding:18px 4vw 22px; box-shadow:0 24px 40px rgba(0,0,0,0.2);
+    }
+    .mobile-menu.open{display:block}
+    .mobile-menu a{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 16px; border-radius:12px; color:rgba(255,255,255,0.92); font-weight:500; font-size:15px;
+    }
+    .mobile-menu a:hover{background:rgba(255,255,255,0.08)}
+    .mobile-menu .btn{width:100%; margin-top:12px}
+
+    @media (max-width:1024px){
+      .nav-links, .phone-mini{display:none}
+      .burger{display:flex}
+    }
+
+    /* =========================================================
+       HERO
+       ========================================================= */
+    .hero{
+      position:relative; overflow:hidden;
+      background:
+        radial-gradient(900px 600px at 78% -10%, rgba(200,230,43,0.18), transparent 60%),
+        radial-gradient(700px 500px at -10% 30%, rgba(255,255,255,0.06), transparent 60%),
+        linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color:#fff;
+      padding:56px 0 0;
+    }
+    .hero::before{
+      content:""; position:absolute; inset:0;
+      background-image:radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+      background-size:28px 28px; opacity:0.22; mask-image:linear-gradient(to bottom, black 60%, transparent);
+      pointer-events:none;
+    }
+    .hero-grid{
+      display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center;
+      padding:36px 0 48px; position:relative; z-index:1;
+    }
+    .hero-badge{
+      display:inline-flex; align-items:center; gap:10px;
+      background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12);
+      padding:8px 14px; border-radius:999px; backdrop-filter:blur(8px);
+      font-size:12.5px; font-weight:600; letter-spacing:0.02em; color:rgba(255,255,255,0.92);
+    }
+    .hero-badge-dot{
+      width:8px; height:8px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 6px rgba(200,230,43,0.18); animation:pulseDot 2s infinite;
+    }
+    @keyframes pulseDot{0%,100%{box-shadow:0 0 0 6px rgba(200,230,43,0.18)}50%{box-shadow:0 0 0 10px rgba(200,230,43,0.08)}}
+    .hero h1{
+      font-size:clamp(36px,5.2vw,64px); font-weight:800; line-height:0.95; letter-spacing:-0.03em; margin:18px 0 10px;
+    }
+    .hero h1 span{color:var(--accent)}
+    .hero-subtitle{
+      font-family:'Playfair Display',serif; font-size:clamp(20px,2.4vw,28px); font-weight:600; color:rgba(255,255,255,0.88); margin-bottom:10px;
+    }
+    .hero-devise{
+      display:inline-flex; align-items:center; gap:10px; flex-wrap:wrap;
+      font-size:12px; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--accent);
+      border:1px solid rgba(200,230,43,0.28); background:rgba(200,230,43,0.08);
+      padding:8px 14px; border-radius:999px; margin:8px 0 18px;
+    }
+    .hero-desc{
+      font-size:17px; line-height:1.7; color:rgba(255,255,255,0.78); max-width:560px; margin-bottom:28px;
+    }
+    .hero-actions{display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+    .hero-trust{
+      display:flex; align-items:center; gap:14px; margin-top:26px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.10); flex-wrap:wrap;
+    }
+    .avatars{display:flex; margin-left:6px}
+    .avatars img{width:36px; height:36px; border-radius:50%; border:2px solid var(--primary); margin-left:-8px; object-fit:cover}
+    .trust-text{font-size:13px; color:rgba(255,255,255,0.72); line-height:1.5}
+    .trust-text strong{color:#fff; font-weight:700}
+
+    /* Hero visuel */
+    .hero-visual{
+      position:relative; height:520px; display:grid; place-items:center;
+    }
+    .hero-card-stack{
+      position:relative; width:min(420px,100%); height:460px;
+    }
+    .hero-img-main{
+      position:absolute; inset:0; border-radius:28px; overflow:hidden;
+      background:#0e1a33; box-shadow:0 32px 64px rgba(0,0,0,0.38), 0 0 0 1px rgba(255,255,255,0.08);
+      transform:rotate(-1.2deg);
+    }
+    .hero-img-main img{width:100%; height:100%; object-fit:cover; opacity:0.96}
+    .hero-img-main::after{
+      content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 45%, rgba(15,35,71,0.55) 100%);
+    }
+    .hero-float{
+      position:absolute; background:#fff; border-radius:18px; padding:14px 16px; box-shadow:var(--shadow-lg);
+      display:flex; align-items:center; gap:12px; border:1px solid var(--border);
+    }
+    .hero-float.top{
+      top:18px; right:-14px; transform:rotate(1.2deg);
+    }
+    .hero-float.bottom{
+      bottom:22px; left:-18px; transform:rotate(-0.8deg); max-width:300px;
+    }
+    .float-icon{
+      width:44px; height:44px; border-radius:12px; display:grid; place-items:center; font-size:20px; flex-shrink:0;
+    }
+    .float-icon.accent{background:var(--accent)}
+    .float-icon.navy{background:var(--primary); color:#fff}
+    .float-title{font-weight:700; font-size:13px; color:var(--text); line-height:1.2}
+    .float-sub{font-size:12.5px; color:var(--muted); line-height:1.3}
+    .hero-stats-mini{
+      position:absolute; bottom:-10px; right:18px; background:var(--accent); color:#0f1a2e;
+      padding:10px 16px; border-radius:999px; font-weight:800; font-size:13px; letter-spacing:-0.01em;
+      display:flex; align-items:center; gap:8px; box-shadow:var(--shadow-accent);
+      transform:rotate(1deg);
+    }
+    @media (max-width:1024px){
+      .hero-grid{grid-template-columns:1fr; gap:18px}
+      .hero-visual{height:420px; order:-1}
+      .hero-card-stack{height:380px}
+      .hero-float.top{right:6px}
+      .hero-float.bottom{left:6px; bottom:10px}
+    }
+    @media (max-width:640px){
+      .hero{padding-top:28px}
+      .hero-visual{height:360px}
+      .hero-card-stack{height:340px; width:100%}
+      .hero-desc{font-size:15.5px}
+    }
+
+    /* =========================================================
+       À PROPOS
+       ========================================================= */
+    .about-grid{
+      display:grid; grid-template-columns:1.05fr 0.95fr; gap:42px; align-items:center;
+    }
+    .about-text h2{margin-bottom:14px}
+    .about-text p{color:var(--muted); font-size:16px; line-height:1.75; margin-bottom:14px}
+    .about-values{
+      display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:20px;
+    }
+    .mini-value{
+      background:var(--bg-soft); border:1px solid var(--border); border-radius:16px; padding:14px;
+      text-align:center;
+    }
+    .mini-value strong{display:block; font-size:13px; font-weight:700; color:var(--primary); margin-top:6px}
+    .mini-value span{font-size:12.5px; color:var(--muted); line-height:1.4; display:block; margin-top:4px}
+    .about-visual{
+      position:relative; background:var(--primary); border-radius:28px; padding:28px; color:#fff;
+      overflow:hidden; box-shadow:var(--shadow-lg);
+    }
+    .about-visual::before{
+      content:""; position:absolute; width:420px; height:420px; right:-120px; top:-120px;
+      background:radial-gradient(circle at center, rgba(200,230,43,0.18), transparent 65%); pointer-events:none;
+    }
+    .about-visual-card{
+      background:#fff; border-radius:20px; padding:20px; color:var(--text); position:relative; z-index:1;
+      box-shadow:0 20px 40px rgba(0,0,0,0.12);
+    }
+    .check-list{margin-top:18px; display:grid; gap:10px}
+    .check-item{
+      display:flex; gap:10px; align-items:flex-start; font-size:14px; font-weight:500; color:rgba(255,255,255,0.92);
+    }
+    .check-item i{
+      width:22px; height:22px; border-radius:50%; background:var(--accent); color:#0f1a2e;
+      display:grid; place-items:center; font-size:12px; flex-shrink:0; margin-top:1px; font-style:normal; font-weight:800;
+    }
+    @media (max-width:900px){
+      .about-grid{grid-template-columns:1fr}
+      .about-values{grid-template-columns:1fr}
+    }
+
+    /* =========================================================
+       CARTES GÉNÉRIQUES
+       ========================================================= */
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    @media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)} .grid-3{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.grid-4{grid-template-columns:1fr} .grid-3{grid-template-columns:1fr}}
+
+    .card{
+      background:#fff; border:1px solid var(--border); border-radius:var(--radius-xl);
+      padding:22px; box-shadow:var(--shadow-sm);
+      transition:all .3s cubic-bezier(.16,1,.3,1);
+      position:relative; overflow:hidden;
+    }
+    .card:hover{
+      transform:translateY(-6px); box-shadow:var(--shadow-lg); border-color:rgba(200,230,43,0.55);
+    }
+    .card-icon{
+      width:48px; height:48px; border-radius:14px; display:grid; place-items:center; font-size:22px;
+      background:var(--bg-soft); border:1px solid var(--border); margin-bottom:14px;
+    }
+    .card h3{font-size:18px; font-weight:700; color:var(--primary); margin-bottom:8px}
+    .card p{font-size:14px; color:var(--muted); line-height:1.65}
+    .card .tag{
+      display:inline-flex; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;
+      color:var(--primary); background:var(--accent-soft); border:1px solid rgba(200,230,43,0.3);
+      padding:5px 9px; border-radius:999px; margin-bottom:12px;
+    }
+
+    /* Classes spécifiques */
+    .class-card .level{
+      font-family:'Playfair Display',serif; font-size:44px; font-weight:800; line-height:1;
+      color:var(--primary); letter-spacing:-0.04em; margin:6px 0 8px;
+    }
+    .class-card .level span{font-size:18px; vertical-align:super; margin-left:2px; color:var(--muted-2)}
+    .class-card::after{
+      content:""; position:absolute; top:0; left:0; right:0; height:3px; background:var(--accent); opacity:0; transition:opacity .3s;
+    }
+    .class-card:hover::after{opacity:1}
+
+    /* Valeurs tweaks */
+    .value-card{text-align:center; padding:26px 20px}
+    .value-card .card-icon{margin:0 auto 14px; width:56px; height:56px; border-radius:16px; font-size:26px; background:var(--accent-soft); border-color:rgba(200,230,43,0.3)}
+    .value-card h3{font-size:16px}
+
+    /* Pourquoi */
+    .why-card{padding:22px; display:flex; gap:14px; align-items:flex-start}
+    .why-card .icon{width:42px; height:42px; border-radius:12px; background:var(--primary); color:#fff; display:grid; place-items:center; font-size:18px; flex-shrink:0}
+    .why-card h3{font-size:15px; margin-bottom:4px}
+    .why-card p{font-size:13.5px}
+
+    /* =========================================================
+       INFOS PRATIQUES
+       ========================================================= */
+    .infos{
+      background:var(--bg-tint); border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    }
+    .infos-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px}
+    @media (max-width:900px){.infos-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:600px){.infos-grid{grid-template-columns:1fr}}
+    .info-item{
+      background:#fff; border:1px solid var(--border); border-radius:18px; padding:20px; display:flex; gap:14px; align-items:flex-start;
+      box-shadow:var(--shadow-sm);
+    }
+    .info-icon{width:44px; height:44px; border-radius:12px; background:var(--primary); color:#fff; display:grid; place-items:center; font-size:18px; flex-shrink:0}
+    .info-item strong{display:block; font-size:14px; color:var(--primary); margin-bottom:4px}
+    .info-item p{font-size:13.5px; color:var(--muted); line-height:1.6}
+    .info-item a{color:var(--primary); font-weight:600; text-decoration:underline; text-underline-offset:3px}
+
+    /* =========================================================
+       GALERIE
+       ========================================================= */
+    .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:28px}
+    @media (max-width:900px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.gallery-grid{grid-template-columns:1fr}}
+    .gallery-item{
+      position:relative; border-radius:20px; overflow:hidden; aspect-ratio:4/3; background:var(--bg-soft);
+      box-shadow:var(--shadow-sm); cursor:zoom-in; border:1px solid var(--border);
+    }
+    .gallery-item img{width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.16,1,.3,1)}
+    .gallery-item:hover img{transform:scale(1.08)}
+    .gallery-overlay{
+      position:absolute; inset:0; background:linear-gradient(180deg, transparent 30%, rgba(27,58,107,0.72) 100%);
+      opacity:0; transition:opacity .3s; display:flex; align-items:flex-end; justify-content:space-between; padding:16px;
+    }
+    .gallery-item:hover .gallery-overlay{opacity:1}
+    .gallery-label{color:#fff; font-weight:600; font-size:13px; line-height:1.3}
+    .gallery-label small{display:block; font-weight:500; opacity:0.85; font-size:12px; margin-top:2px}
+    .loupe{
+      width:38px; height:38px; border-radius:50%; background:#fff; color:var(--primary);
+      display:grid; place-items:center; font-size:16px; box-shadow:0 8px 20px rgba(0,0,0,0.18)
+    }
+
+    /* Lightbox */
+    .lightbox{
+      position:fixed; inset:0; z-index:80; background:rgba(6,14,32,0.88); backdrop-filter:blur(10px);
+      display:none; align-items:center; justify-content:center; padding:24px;
+    }
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(1100px,92vw); max-height:88vh; border-radius:18px; box-shadow:0 32px 64px rgba(0,0,0,0.4)}
+    .lightbox-close{
+      position:absolute; top:18px; right:18px; width:44px; height:44px; border-radius:50%;
+      background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.18); color:#fff;
+      display:grid; place-items:center; font-size:22px; cursor:pointer; backdrop-filter:blur(8px);
+    }
+
+    /* =========================================================
+       STATS
+       ========================================================= */
+    .stats{
+      background:var(--primary); color:#fff; position:relative; overflow:hidden;
+    }
+    .stats::before{
+      content:""; position:absolute; inset:0;
+      background:radial-gradient(600px 400px at 20% 0%, rgba(200,230,43,0.14), transparent 60%),
+                 radial-gradient(700px 500px at 90% 100%, rgba(255,255,255,0.06), transparent 60%);
+      pointer-events:none;
+    }
+    .stats-grid{
+      display:grid; grid-template-columns:repeat(4,1fr); gap:18px; position:relative; z-index:1;
+    }
+    @media (max-width:900px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:520px){.stats-grid{grid-template-columns:1fr}}
+    .stat{
+      background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.10);
+      border-radius:20px; padding:26px; text-align:center; backdrop-filter:blur(8px);
+    }
+    .stat-number{
+      font-family:'Playfair Display',serif; font-size:44px; font-weight:800; line-height:1; color:var(--accent); letter-spacing:-0.03em;
+    }
+    .stat-label{font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:rgba(255,255,255,0.86); margin-top:8px}
+    .stat-sub{font-size:13px; color:rgba(255,255,255,0.62); margin-top:4px}
+
+    /* =========================================================
+       PROFESSEURS
+       ========================================================= */
+    .teachers-intro{max-width:720px; margin:0 auto 28px; text-align:center}
+    .teachers-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    @media (max-width:1024px){.teachers-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.teachers-grid{grid-template-columns:1fr}}
+    .teacher-card{
+      background:#fff; border:1px solid var(--border); border-radius:22px; overflow:hidden;
+      box-shadow:var(--shadow-sm); transition:all .3s cubic-bezier(.16,1,.3,1);
+    }
+    .teacher-card:hover{transform:translateY(-6px); box-shadow:var(--shadow-lg); border-color:rgba(200,230,43,0.45)}
+    .teacher-photo{position:relative; height:280px; overflow:hidden; background:var(--bg-soft)}
+    .teacher-photo img{width:100%; height:100%; object-fit:cover; transition:transform .6s}
+    .teacher-card:hover .teacher-photo img{transform:scale(1.05)}
+    .teacher-badge{
+      position:absolute; left:14px; bottom:14px; background:var(--accent); color:#0f1a2e;
+      font-size:11px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;
+      padding:6px 10px; border-radius:999px; box-shadow:0 6px 16px rgba(0,0,0,0.14)
+    }
+    .teacher-body{padding:18px 18px 20px}
+    .teacher-body h3{font-size:16px; color:var(--primary); margin-bottom:2px}
+    .teacher-role{font-size:12.5px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted-2); margin-bottom:10px}
+    .teacher-body p{font-size:13.5px; color:var(--muted); line-height:1.6; font-style:italic}
+    .teacher-meta{display:flex; gap:8px; margin-top:12px; flex-wrap:wrap}
+    .teacher-meta span{
+      font-size:11.5px; font-weight:600; padding:6px 10px; border-radius:999px;
+      background:var(--bg-soft); border:1px solid var(--border); color:var(--muted);
+    }
+
+    /* =========================================================
+       FAQ
+       ========================================================= */
+    .faq-wrap{max-width:760px; margin:0 auto; margin-top:26px}
+    .faq-item{
+      background:#fff; border:1px solid var(--border); border-radius:16px; margin-bottom:12px;
+      overflow:hidden; box-shadow:var(--shadow-sm); transition:border-color .2s;
+    }
+    .faq-item.open{border-color:rgba(200,230,43,0.55); box-shadow:var(--shadow-md)}
+    .faq-q{
+      width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px;
+      padding:18px 18px; background:#fff; border:0; cursor:pointer; text-align:left;
+    }
+    .faq-q h3{font-family:'Inter',sans-serif; font-size:15px; font-weight:600; color:var(--primary); letter-spacing:-0.01em}
+    .faq-icon{
+      width:36px; height:36px; border-radius:50%; background:var(--bg-soft); border:1px solid var(--border);
+      display:grid; place-items:center; font-size:18px; font-weight:700; color:var(--primary); flex-shrink:0; transition:all .25s;
+    }
+    .faq-item.open .faq-icon{background:var(--accent); border-color:var(--accent); transform:rotate(45deg)}
+    .faq-a{
+      display:grid; grid-template-rows:0fr; transition:grid-template-rows .35s cubic-bezier(.16,1,.3,1);
+    }
+    .faq-item.open .faq-a{grid-template-rows:1fr}
+    .faq-a-inner{overflow:hidden}
+    .faq-a-inner p{padding:0 18px 18px; font-size:14px; color:var(--muted); line-height:1.7}
+
+    /* =========================================================
+       CONTACT
+       ========================================================= */
+    .contact-grid{display:grid; grid-template-columns:1.05fr 0.95fr; gap:28px; align-items:start; margin-top:28px}
+    @media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+    .contact-card{
+      background:#fff; border:1px solid var(--border); border-radius:22px; padding:22px; box-shadow:var(--shadow-sm)
+    }
+    .contact-actions{display:flex; gap:12px; flex-wrap:wrap; margin:18px 0 20px}
+    .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width:600px){.form-grid{grid-template-columns:1fr}}
+    .field{display:grid; gap:6px}
+    .field label{font-size:12.5px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--primary)}
+    .field input, .field textarea{
+      width:100%; padding:13px 14px; border-radius:12px; border:1px solid var(--border);
+      background:#fff; font-family:'Inter',sans-serif; font-size:14px; color:var(--text);
+      outline:none; transition:border-color .2s, box-shadow .2s;
+    }
+    .field textarea{min-height:110px; resize:vertical}
+    .field input:focus, .field textarea:focus{border-color:var(--primary); box-shadow:0 0 0 4px rgba(27,58,107,0.08)}
+    .form-foot{display:flex; align-items:center; gap:12px; margin-top:14px; flex-wrap:wrap}
+    .form-note{font-size:12.5px; color:var(--muted)}
+    .map-wrap{
+      background:#fff; border:1px solid var(--border); border-radius:22px; overflow:hidden; box-shadow:var(--shadow-sm);
+    }
+    .map-head{
+      padding:16px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px;
+      border-bottom:1px solid var(--border); background:var(--bg-soft);
+    }
+    .map-head strong{font-size:13px; color:var(--primary)}
+    .map-head span{font-size:12.5px; color:var(--muted)}
+    .map-iframe{height:380px; background:var(--bg-tint); position:relative; overflow:hidden}
+    .map-iframe iframe{width:100%; height:100%; border:0; filter:grayscale(0.1) contrast(1.05)}
+    .map-placeholder{
+      position:absolute; inset:0; display:grid; place-items:center; text-align:center; padding:24px;
+      background:
+        radial-gradient(500px 300px at 50% 0%, rgba(27,58,107,0.08), transparent 60%),
+        var(--bg-tint);
+    }
+    .toast{
+      position:fixed; bottom:18px; left:50%; transform:translateX(-50%) translateY(20px);
+      background:var(--primary); color:#fff; padding:14px 18px; border-radius:999px;
+      font-size:14px; font-weight:600; box-shadow:var(--shadow-lg);
+      opacity:0; pointer-events:none; transition:all .35s; z-index:90;
+      display:flex; align-items:center; gap:10px; border:1px solid rgba(255,255,255,0.12)
+    }
+    .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+
+    /* =========================================================
+       CTA FINAL
+       ========================================================= */
+    .cta{
+      background:var(--primary); color:#fff; text-align:center; position:relative; overflow:hidden;
+    }
+    .cta::before{
+      content:""; position:absolute; inset:0;
+      background:radial-gradient(800px 400px at 50% 0%, rgba(200,230,43,0.16), transparent 60%),
+                 radial-gradient(600px 400px at 90% 100%, rgba(255,255,255,0.06), transparent 60%);
+      pointer-events:none;
+    }
+    .cta-inner{position:relative; z-index:1; max-width:760px; margin:0 auto}
+    .cta h2{font-size:clamp(28px,4vw,42px); color:#fff; margin:14px 0 10px}
+    .cta p{color:rgba(255,255,255,0.76); font-size:16px; margin-bottom:24px}
+
+    /* =========================================================
+       FOOTER
+       ========================================================= */
+    .footer{
+      background:#0a1931; color:rgba(255,255,255,0.78); padding:42px 0 24px; border-top:1px solid rgba(255,255,255,0.08)
+    }
+    .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:28px; align-items:start}
+    @media (max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+    .footer-brand{display:flex; gap:12px; align-items:center; margin-bottom:14px}
+    .footer-brand .logo-box{background:#fff; color:var(--primary)}
+    .footer h4{color:#fff; font-size:13px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:14px}
+    .footer-links a{display:block; padding:7px 0; font-size:14px; color:rgba(255,255,255,0.72); transition:color .2s}
+    .footer-links a:hover{color:#fff}
+    .footer-bottom{
+      margin-top:28px; padding-top:18px; border-top:1px solid rgba(255,255,255,0.08);
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      font-size:13px; color:rgba(255,255,255,0.58)
+    }
+    .socials{display:flex; gap:10px}
+    .socials a{width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.10); display:grid; place-items:center; color:#fff; transition:all .2s}
+    .socials a:hover{background:var(--accent); color:#0f1a2e; border-color:var(--accent); transform:translateY(-1px)}
+
+    /* =========================================================
+       WHATSAPP FLOAT
+       ========================================================= */
+    .wa-float{
+      position:fixed; right:18px; bottom:18px; z-index:60;
+      width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff;
+      display:grid; place-items:center; box-shadow:0 12px 28px rgba(37,211,102,0.38), 0 0 0 1px rgba(255,255,255,0.12);
+      border:0; cursor:pointer; transition:transform .2s;
+    }
+    .wa-float:hover{transform:translateY(-2px) scale(1.04)}
+    .wa-float::before{
+      content:""; position:absolute; inset:0; border-radius:50%; background:#25D366; animation:pulseWA 1.8s infinite; z-index:-1;
+    }
+    @keyframes pulseWA{0%{transform:scale(1); opacity:0.55} 100%{transform:scale(1.45); opacity:0}}
+    .wa-tooltip{
+      position:absolute; right:66px; top:50%; transform:translateY(-50%);
+      background:#0f1a2e; color:#fff; padding:9px 12px; border-radius:12px; font-size:12.5px; font-weight:600;
+      white-space:nowrap; box-shadow:var(--shadow-lg); opacity:0; pointer-events:none; transition:all .2s;
+    }
+    .wa-float:hover .wa-tooltip{opacity:1; transform:translateY(-50%) translateX(-4px)}
+
+    /* =========================================================
+       ANIMATIONS SCROLL
+       ========================================================= */
+    .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1)}
+    .reveal.visible{opacity:1; transform:none}
+    .reveal-delay-1{transition-delay:.08s}
+    .reveal-delay-2{transition-delay:.16s}
+    .reveal-delay-3{transition-delay:.24s}
+    .reveal-delay-4{transition-delay:.32s}
+
+    /* Accessibilité : réduction animation */
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .reveal{opacity:1; transform:none}
+      .card:hover, .teacher-card:hover{transform:none}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" aria-label="Navigation principale">
+    <div class="container nav-inner">
+      <a href="#accueil" class="brand" aria-label="Collège Privé Awéré - Accueil">
+        <div class="logo-box">CPA</div>
+        <div class="brand-text">
+          <strong>Collège Privé Awéré</strong>
+          <span>Grand Zia • Depuis 2025</span>
+        </div>
+      </a>
+
+      <div class="nav-links" role="navigation">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#classes">Classes</a>
+        <a href="#valeurs">Valeurs</a>
+        <a href="#professeurs">Professeurs</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="tel:+2250564123923" class="phone-mini" aria-label="Appeler le collège">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.09 5.18 2 2 0 0 1 5.07 3h3a2 2 0 0 1 2 1.72l.4 3.2a2 2 0 0 1-.57 1.65l-1.6 1.6a16 16 0 0 0 6 6l1.6-1.6a2 2 0 0 1 1.65-.57l3.2.4A2 2 0 0 1 22 16.92z"/></svg>
+          +225 05 64 12 39 23
+        </a>
+        <a href="#contact" class="btn btn-accent" style="padding:11px 18px; font-size:14px">Nous contacter</a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#accueil">Accueil <span>→</span></a>
+      <a href="#apropos">À propos <span>→</span></a>
+      <a href="#classes">Classes <span>→</span></a>
+      <a href="#valeurs">Valeurs <span>→</span></a>
+      <a href="#professeurs">Professeurs <span>→</span></a>
+      <a href="#galerie">Galerie <span>→</span></a>
+      <a href="#contact">Contact <span>→</span></a>
+      <a href="#contact" class="btn btn-accent">Nous contacter</a>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="accueil">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge reveal">
+            <span class="hero-badge-dot"></span>
+            Inscriptions ouvertes • Rentrée Septembre 2025
+          </div>
+          <h1 class="reveal reveal-delay-1">Collège Privé <br><span>Awéré</span></h1>
+          <div class="hero-subtitle reveal reveal-delay-1">Grand Zia</div>
+          <div class="hero-devise reveal reveal-delay-2">Discipline • Forge • Excellence</div>
+          <p class="hero-desc reveal reveal-delay-2">
+            Un nouvel établissement d'excellence ouvre ses portes à la rentrée 2025 à Grand Zia.
+            Offrez à votre enfant un cadre d'apprentissage moderne, rigoureux et bienveillant.
+          </p>
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="#contact" class="btn btn-accent">Inscrire mon enfant →</a>
+            <a href="#apropos" class="btn btn-ghost">Découvrir l'établissement</a>
+          </div>
+          <div class="hero-trust reveal reveal-delay-4">
+            <div class="avatars" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=200&auto=format&fit=crop" alt="">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200&auto=format&fit=crop" alt="">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop" alt="">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop" alt="">
+            </div>
+            <div class="trust-text">
+              <strong>Rejoignez les premières familles fondatrices</strong><br>
+              Déjà +40 pré-inscriptions • Places limitées par classe
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-2" aria-hidden="true">
+          <div class="hero-card-stack">
+            <div class="hero-img-main">
+              <!-- Remplacer les URLs par les vraies photos -->
+              <img src="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=900&auto=format&fit=crop" alt="Salle de classe moderne du Collège Privé Awéré">
+            </div>
+            <div class="hero-float top">
+              <div class="float-icon accent">🎓</div>
+              <div>
+                <div class="float-title">100% orienté réussite</div>
+                <div class="float-sub">De la 6ème à la 3ème • BEPC</div>
+              </div>
+            </div>
+            <div class="hero-float bottom">
+              <div class="float-icon navy">✓</div>
+              <div>
+                <div class="float-title">Suivi personnalisé</div>
+                <div class="float-sub">Chaque élève accompagné vers l'excellence par nos enseignants</div>
+              </div>
+            </div>
+            <div class="hero-stats-mini">✦ Rentrée Sept. 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== À PROPOS ==================== -->
+  <section id="apropos">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="eyebrow">À propos • Notre identité</span>
+          <h2 class="section-title">Former des esprits disciplinés, cultivés et prêts pour l'avenir</h2>
+          <p>
+            Le <strong>Collège Privé Awéré de Grand Zia</strong> est né d'une ambition claire : offrir aux familles de la région un établissement privé de référence, alliant exigence académique, cadre bienveillant et valeurs humaines fortes.
+          </p>
+          <p>
+            Nous croyons qu'un enfant s'épanouit quand il évolue dans un environnement structuré, respectueux et encourageant — où l'effort est valorisé et chaque progrès célébré.
+          </p>
+          <div class="about-values">
+            <div class="mini-value">
+              <div style="font-size:20px">🎯</div>
+              <strong>Mission</strong>
+              <span>Former des élèves disciplinés, cultivés et prêts pour l'avenir</span>
+            </div>
+            <div class="mini-value">
+              <div style="font-size:20px">🔭</div>
+              <strong>Vision</strong>
+              <span>Devenir la référence de l'enseignement privé de qualité</span>
+            </div>
+            <div class="mini-value">
+              <div style="font-size:20px">💎</div>
+              <strong>Valeurs</strong>
+              <span>Discipline, forge du caractère, excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual reveal reveal-delay-2">
+          <div style="position:relative; z-index:1">
+            <span class="eyebrow dark">Pourquoi Grand Zia nous fait confiance</span>
+            <h3 style="font-size:24px; margin:14px 0 12px; line-height:1.2">Un cadre d'apprentissage moderne, rigoureux et humain</h3>
+            <p style="color:rgba(255,255,255,0.74); font-size:14.5px; line-height:1.7">
+              Des salles équipées, des effectifs maîtrisés et une équipe pédagogique passionnée pour révéler le potentiel de chaque enfant.
+            </p>
+          </div>
+
+          <div class="about-visual-card" style="margin-top:22px">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px">
+              <div style="width:44px; height:44px; border-radius:12px; background:var(--accent); display:grid; place-items:center; font-weight:800; color:#0f1a2e">CPA</div>
+              <div>
+                <div style="font-weight:700; font-size:14px; color:var(--primary)">Collège Privé Awéré</div>
+                <div style="font-size:12px; color:var(--muted)">Grand Zia • Côte d'Ivoire</div>
+              </div>
+              <span style="margin-left:auto; background:var(--accent); color:#0f1a2e; font-size:11px; font-weight:800; padding:6px 10px; border-radius:999px">2025</span>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; text-align:center">
+              <div style="background:var(--bg-soft); border:1px solid var(--border); border-radius:14px; padding:14px">
+                <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:800; color:var(--primary)">4</div>
+                <div style="font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted)">Niveaux</div>
+              </div>
+              <div style="background:var(--bg-soft); border:1px solid var(--border); border-radius:14px; padding:14px">
+                <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:800; color:var(--primary)">+10</div>
+                <div style="font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted)">Enseignants</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="check-list">
+            <div class="check-item"><i>✓</i> Encadrement bienveillant et exigeant</div>
+            <div class="check-item"><i>✓</i> Pédagogie active et suivi individualisé</div>
+            <div class="check-item"><i>✓</i> Éducation aux valeurs et à la citoyenneté</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NOS CLASSES ==================== -->
+  <section id="classes" style="background:var(--bg-soft); border-top:1px solid var(--border); border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div style="text-align:center; max-width:700px; margin:0 auto 28px">
+        <span class="eyebrow">Nos classes • De la 6ème à la 3ème</span>
+        <h2 class="section-title">Un parcours structuré vers la réussite</h2>
+        <p class="section-desc" style="margin:0 auto">Quatre niveaux pensés pour accompagner votre enfant à chaque étape, avec des programmes conformes et un accompagnement renforcé.</p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card class-card reveal">
+          <span class="tag">Niveau 1</span>
+          <div class="card-icon">📘</div>
+          <div class="level">6<span>ème</span></div>
+          <h3>Poser des bases solides</h3>
+          <p>Première étape du collège : consolider les fondamentaux et installer de bonnes méthodes de travail.</p>
+        </article>
+        <article class="card class-card reveal reveal-delay-1">
+          <span class="tag">Niveau 2</span>
+          <div class="card-icon">🔬</div>
+          <div class="level">5<span>ème</span></div>
+          <h3>Approfondir & éveiller</h3>
+          <p>Approfondir les acquis et développer la curiosité à travers des apprentissages actifs.</p>
+        </article>
+        <article class="card class-card reveal reveal-delay-2">
+          <span class="tag">Niveau 3</span>
+          <div class="card-icon">🧭</div>
+          <div class="level">4<span>ème</span></div>
+          <h3>Renforcer & orienter</h3>
+          <p>Renforcer les compétences et préparer l'orientation avec un suivi personnalisé.</p>
+        </article>
+        <article class="card class-card reveal reveal-delay-3">
+          <span class="tag">Niveau 4 • BEPC</span>
+          <div class="card-icon">🎓</div>
+          <div class="level">3<span>ème</span></div>
+          <h3>Cap sur le BEPC</h3>
+          <p>L'année décisive : cap sur le BEPC avec confiance, méthode et entraînements intensifs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NOS VALEURS ==================== -->
+  <section id="valeurs">
+    <div class="container">
+      <div style="text-align:center; max-width:680px; margin:0 auto 28px">
+        <span class="eyebrow">Nos valeurs • Ce qui nous guide</span>
+        <h2 class="section-title">L'excellence se cultive chaque jour</h2>
+        <p class="section-desc" style="margin:0 auto">Quatre piliers qui façonnent notre projet éducatif et la vie au collège.</p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card value-card reveal">
+          <div class="card-icon">🎯</div>
+          <h3>Discipline</h3>
+          <p>Apprendre dans un cadre structuré, respectueux et propice à la concentration.</p>
+        </article>
+        <article class="card value-card reveal reveal-delay-1">
+          <div class="card-icon">🤝</div>
+          <h3>Respect</h3>
+          <p>Développer de bonnes valeurs humaines, l'entraide et le vivre-ensemble.</p>
+        </article>
+        <article class="card value-card reveal reveal-delay-2">
+          <div class="card-icon">💪</div>
+          <h3>Travail</h3>
+          <p>Encourager l'effort, la persévérance et le goût du travail bien fait.</p>
+        </article>
+        <article class="card value-card reveal reveal-delay-3">
+          <div class="card-icon">🏆</div>
+          <h3>Excellence</h3>
+          <p>Accompagner chaque élève vers la réussite et révéler son plein potentiel.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== POURQUOI NOUS CHOISIR ==================== -->
+  <section style="background:var(--bg-soft); border-top:1px solid var(--border); border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:16px; margin-bottom:26px">
+        <div>
+          <span class="eyebrow">Pourquoi nous choisir</span>
+          <h2 class="section-title" style="margin-bottom:8px">Un environnement pensé pour réussir</h2>
+          <p class="section-desc">Tout est réuni pour que votre enfant apprenne sereinement et progresse durablement.</p>
+        </div>
+        <a href="#contact" class="btn btn-dark">Pré-inscrire mon enfant →</a>
+      </div>
+
+      <div class="grid-4">
+        <article class="card why-card reveal">
+          <div class="icon">✓</div>
+          <div><h3>Encadrement de qualité</h3><p>Enseignants qualifiés, pédagogie active et classes à effectif maîtrisé.</p></div>
+        </article>
+        <article class="card why-card reveal reveal-delay-1">
+          <div class="icon">◈</div>
+          <div><h3>Discipline rigoureuse</h3><p>Un cadre clair, juste et bienveillant qui sécurise et fait grandir.</p></div>
+        </article>
+        <article class="card why-card reveal reveal-delay-2">
+          <div class="icon">♡</div>
+          <div><h3>Suivi personnalisé</h3><p>Chaque élève est connu, écouté et accompagné selon ses besoins.</p></div>
+        </article>
+        <article class="card why-card reveal reveal-delay-3">
+          <div class="icon">✦</div>
+          <div><h3>Environnement d'excellence</h3><p>Salles équipées, cour spacieuse et esprit d'émulation positive.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INFOS PRATIQUES ==================== -->
+  <section class="infos" id="infos">
+    <div class="container">
+      <div class="reveal" style="text-align:center; max-width:680px; margin:0 auto">
+        <span class="eyebrow">Informations pratiques</span>
+        <h2 class="section-title">Tout ce que vous devez savoir</h2>
+        <p class="section-desc" style="margin:0 auto">Rentrée, horaires, lieu et modalités d'inscription — en toute transparence.</p>
+      </div>
+
+      <div class="infos-grid">
+        <div class="info-item reveal">
+          <div class="info-icon">📅</div>
+          <div>
+            <strong>Date de rentrée</strong>
+            <p><strong style="color:var(--primary)">Septembre 2025</strong><br>Pré-rentrées et réunions parents programmées fin août. Dates précises communiquées lors de l'inscription.</p>
+          </div>
+        </div>
+        <div class="info-item reveal reveal-delay-1">
+          <div class="info-icon">🕗</div>
+          <div>
+            <strong>Horaires</strong>
+            <p>Lundi – Vendredi<br><strong style="color:var(--primary)">7h30 – 17h00</strong><br>Études surveillées et appui pédagogique inclus.</p>
+          </div>
+        </div>
+        <div class="info-item reveal reveal-delay-2">
+          <div class="info-icon">📍</div>
+          <div>
+            <strong>Adresse</strong>
+            <!-- Modifier l'adresse exacte ici -->
+            <p>Grand Zia, Côte d'Ivoire<br><span style="font-size:12px; background:var(--accent-soft); padding:2px 6px; border-radius:6px; border:1px solid rgba(200,230,43,0.3)">À compléter : quartier / repère exact</span></p>
+          </div>
+        </div>
+        <div class="info-item reveal">
+          <div class="info-icon">📋</div>
+          <div>
+            <strong>Inscription</strong>
+            <p>Se présenter à l'administration ou nous contacter via WhatsApp. <a href="https://wa.me/2250564123923" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+          </div>
+        </div>
+        <div class="info-item reveal reveal-delay-1">
+          <div class="info-icon">📞</div>
+          <div>
+            <strong>Contact direct</strong>
+            <p><a href="tel:+2250564123923">+225 05 64 12 39 23</a><br>Appel & WhatsApp • Lun–Sam 7h30–18h</p>
+          </div>
+        </div>
+        <div class="info-item reveal reveal-delay-2" style="background:var(--primary); border-color:var(--primary); color:#fff">
+          <div class="info-icon" style="background:var(--accent); color:#0f1a2e">✦</div>
+          <div>
+            <strong style="color:#fff">Places limitées</strong>
+            <p style="color:rgba(255,255,255,0.78)">Pour garantir un suivi personnalisé, nos classes sont à effectif réduit. Réservez tôt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALERIE ==================== -->
+  <section id="galerie">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:16px">
+        <div>
+          <span class="eyebrow">Galerie • Vie du collège</span>
+          <h2 class="section-title" style="margin-bottom:8px">Un cadre qui donne envie d'apprendre</h2>
+          <p class="section-desc">Aperçu de notre environnement — salles, cour, moments de classe et vie collective.</p>
+        </div>
+        <span style="font-size:12px; color:var(--muted); background:var(--bg-soft); border:1px solid var(--border); padding:8px 12px; border-radius:999px">Cliquez pour agrandir • Photos provisoires</span>
+      </div>
+
+      <!-- Remplacer les URLs par les vraies photos -->
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-img="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=600&auto=format&fit=crop" alt="Salle de classe moderne — Collège Privé Awéré" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Salle de classe moderne<small>Équipée & lumineuse</small></div><div class="loupe">⌕</div></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-img="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=600&auto=format&fit=crop" alt="Élèves en activité — concentration et entraide" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Élèves en activité<small>Apprentissage collaboratif</small></div><div class="loupe">⌕</div></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2" data-img="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=600&auto=format&fit=crop" alt="Cour d'école — espace de récréation à Grand Zia" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Cour d'école<small>Espace aéré & sécurisé</small></div><div class="loupe">⌕</div></div>
+        </div>
+        <div class="gallery-item reveal" data-img="https://images.unsplash.com/photo-1529390079861-591de354faf5?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?q=80&w=600&auto=format&fit=crop" alt="Moment pédagogique — enseignant et élèves" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Moment pédagogique<small>Interaction & bienveillance</small></div><div class="loupe">⌕</div></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-img="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=600&auto=format&fit=crop" alt="Tableau et apprentissage — pédagogie active" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Tableau & apprentissage<small>Pédagogie active</small></div><div class="loupe">⌕</div></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2" data-img="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600&auto=format&fit=crop" alt="Groupe d'élèves — esprit de promotion" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-label">Groupe d'élèves<small>Esprit de promotion</small></div><div class="loupe">⌕</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">×</button>
+    <img id="lightboxImg" alt="Photo agrandie">
+  </div>
+
+  <!-- ==================== STATISTIQUES ==================== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div style="text-align:center; max-width:680px; margin:0 auto 28px" class="reveal">
+        <span class="eyebrow dark">En chiffres • Rentrée 2025</span>
+        <h2 class="section-title light" style="margin-bottom:8px">Une école à taille humaine, tournée vers l'excellence</h2>
+        <p class="section-desc light" style="margin:0 auto">Des indicateurs concrets qui traduisent notre engagement pour la qualité.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="stat-number" data-target="4">0</div>
+          <div class="stat-label">Niveaux d'enseignement</div>
+          <div class="stat-sub">De la 6ème à la 3ème</div>
+        </div>
+        <div class="stat reveal reveal-delay-1">
+          <div class="stat-number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-label">Enseignants qualifiés</div>
+          <div class="stat-sub">Équipe pédagogique dédiée</div>
+        </div>
+        <div class="stat reveal reveal-delay-2">
+          <div class="stat-number" data-target="4">0</div>
+          <div class="stat-label">Classes équipées</div>
+          <div class="stat-sub">Salles modernes & aérées</div>
+        </div>
+        <div class="stat reveal reveal-delay-3">
+          <div class="stat-number" data-target="100" data-suffix="%">0</div>
+          <div class="stat-label">Orienté réussite</div>
+          <div class="stat-sub">Cap sur le BEPC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSEURS ==================== -->
+  <section id="professeurs" style="background:var(--bg-soft); border-top:1px solid var(--border); border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="teachers-intro reveal">
+        <span class="eyebrow">Corps enseignant • L'équipe Awéré</span>
+        <h2 class="section-title">Des professeurs passionnés, proches des élèves</h2>
+        <p class="section-desc" style="margin:0 auto">
+          Une équipe ivoirienne expérimentée, choisie pour son exigence, sa pédagogie et son engagement humain. Chaque enseignant connaît ses élèves et les accompagne vers le meilleur d'eux-mêmes.
+        </p>
+      </div>
+
+      <div class="teachers-grid">
+        <!-- Prof 1 -->
+        <article class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=600&auto=format&fit=crop" alt="Mme Kouamé Akissi Marie — Directrice, Lettres Modernes" loading="lazy">
+            <span class="teacher-badge">Direction</span>
+          </div>
+          <div class="teacher-body">
+            <h3>Mme Kouamé Akissi Marie</h3>
+            <div class="teacher-role">Directrice • Lettres Modernes</div>
+            <p>« Chaque enfant porte en lui une excellence à révéler. Notre rôle est de l'éclairer avec rigueur et bienveillance. »</p>
+            <div class="teacher-meta"><span>📚 Français</span><span>🎭 Culture</span></div>
+          </div>
+        </article>
+        <!-- Prof 2 -->
+        <article class="teacher-card reveal reveal-delay-1">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="M. Yao Kouassi Jean-Marc — Mathématiques" loading="lazy">
+            <span class="teacher-badge">Mathématiques</span>
+          </div>
+          <div class="teacher-body">
+            <h3>M. Yao Kouassi Jean-Marc</h3>
+            <div class="teacher-role">Professeur • Mathématiques</div>
+            <p>« Les maths forment l'esprit : logique, méthode et confiance. J'amène chaque élève à se dépasser. »</p>
+            <div class="teacher-meta"><span>∑ Algèbre</span><span>📐 Géométrie</span></div>
+          </div>
+        </article>
+        <!-- Prof 3 -->
+        <article class="teacher-card reveal reveal-delay-2">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=600&auto=format&fit=crop" alt="Mme Traoré Fatoumata — Sciences Physiques" loading="lazy">
+            <span class="teacher-badge">Sciences</span>
+          </div>
+          <div class="teacher-body">
+            <h3>Mme Traoré Fatoumata</h3>
+            <div class="teacher-role">Professeure • Physique-Chimie</div>
+            <p>« Expérimenter, comprendre, s'émerveiller : la science devient vivante quand on la touche. »</p>
+            <div class="teacher-meta"><span>⚗️ Chimie</span><span>🔬 Physique</span></div>
+          </div>
+        </article>
+        <!-- Prof 4 -->
+        <article class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=600&auto=format&fit=crop" alt="M. Koné Mamadou Idriss — Histoire-Géographie" loading="lazy">
+            <span class="teacher-badge">Humanités</span>
+          </div>
+          <div class="teacher-body">
+            <h3>M. Koné Mamadou Idriss</h3>
+            <div class="teacher-role">Professeur • Histoire-Géographie</div>
+            <p>« Connaître son histoire et son territoire, c'est se donner les clés pour construire l'avenir. »</p>
+            <div class="teacher-meta"><span>🌍 Géographie</span><span>🏛️ Histoire</span></div>
+          </div>
+        </article>
+        <!-- Prof 5 -->
+        <article class="teacher-card reveal reveal-delay-1">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?q=80&w=600&auto=format&fit=crop" alt="Mme Bamba Affoué Grâce — Anglais" loading="lazy">
+            <span class="teacher-badge">Langues</span>
+          </div>
+          <div class="teacher-body">
+            <h3>Mme Bamba Affoué Grâce</h3>
+            <div class="teacher-role">Professeure • Anglais</div>
+            <p>« L'anglais ouvre le monde. J'apprends à mes élèves à s'exprimer avec aisance et assurance. »</p>
+            <div class="teacher-meta"><span>🇬🇧 Anglais</span><span>💬 Oral</span></div>
+          </div>
+        </article>
+        <!-- Prof 6 -->
+        <article class="teacher-card reveal reveal-delay-2">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?q=80&w=600&auto=format&fit=crop" alt="M. Diarrassouba Seydou — SVT et Vie de classe" loading="lazy">
+            <span class="teacher-badge">SVT • Vie de classe</span>
+          </div>
+          <div class="teacher-body">
+            <h3>M. Diarrassouba Seydou</h3>
+            <div class="teacher-role">Professeur • SVT</div>
+            <p>« Écouter, encourager, cadre : la vie de classe forge le respect et l'esprit d'équipe. »</p>
+            <div class="teacher-meta"><span>🌱 SVT</span><span>🤝 Vie de classe</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="reveal" style="margin-top:22px; background:#fff; border:1px solid var(--border); border-radius:18px; padding:16px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; box-shadow:var(--shadow-sm)">
+        <div style="display:flex; gap:12px; align-items:center">
+          <div style="width:44px; height:44px; border-radius:12px; background:var(--primary); color:#fff; display:grid; place-items:center; font-size:18px">✦</div>
+          <div>
+            <div style="font-weight:700; font-size:14px; color:var(--primary)">Recrutement exigeant & formation continue</div>
+            <div style="font-size:13px; color:var(--muted)">Tous nos enseignants sont diplômés et formés à la pédagogie par compétences.</div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-dark">Rencontrer l'équipe →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section id="faq">
+    <div class="container">
+      <div style="text-align:center; max-width:680px; margin:0 auto" class="reveal">
+        <span class="eyebrow">FAQ • Questions fréquentes</span>
+        <h2 class="section-title">Toutes les réponses pour vous décider sereinement</h2>
+        <p class="section-desc" style="margin:0 auto">Vous ne trouvez pas votre réponse ? Écrivez-nous sur WhatsApp, nous répondons rapidement.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="faq-item open reveal">
+          <button class="faq-q" aria-expanded="true">
+            <h3>Quand ouvrent les inscriptions ?</h3>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Les inscriptions sont ouvertes dès maintenant pour la rentrée de septembre 2025. Les places étant limitées, nous vous conseillons de vous pré-inscrire rapidement via WhatsApp ou le formulaire de contact.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            <h3>Quels niveaux sont disponibles ?</h3>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Nous accueillons les élèves de la 6ème à la 3ème. Chaque niveau dispose de classes à effectif maîtrisé pour un suivi de qualité jusqu'au BEPC.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            <h3>Comment inscrire mon enfant ?</h3>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Contactez-nous via WhatsApp au <strong>+225 05 64 12 39 23</strong> ou remplissez le formulaire ci-dessous. Vous pouvez aussi vous présenter directement à l'administration à Grand Zia. Notre équipe vous accompagne à chaque étape.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            <h3>Quels documents fournir ?</h3>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Extrait de naissance, bulletins de l'année précédente, photos d'identité et certificat de scolarité. La liste complète vous sera remise lors de la pré-inscription.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            <h3>Comment contacter l'administration ?</h3>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Via WhatsApp, appel téléphonique au +225 05 64 12 39 23 ou en vous présentant directement à l'établissement à Grand Zia, du lundi au samedi.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" style="background:var(--bg-soft); border-top:1px solid var(--border)">
+    <div class="container">
+      <div style="max-width:680px" class="reveal">
+        <span class="eyebrow">Contact • Réponse rapide</span>
+        <h2 class="section-title">Prenons contact</h2>
+        <p class="section-desc">Une question ? Un projet d'inscription ? Écrivez-nous. Nous répondons en quelques heures.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3 style="font-size:18px; color:var(--primary)">Écrivez-nous directement</h3>
+          <p style="font-size:14px; color:var(--muted); margin-top:6px">Le moyen le plus rapide : WhatsApp. Ou utilisez le formulaire, nous vous rappelons.</p>
+
+          <div class="contact-actions">
+            <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.05 4.94A9.82 9.82 0 0 0 12.03 2C6.58 2 2.14 6.45 2.14 10.9c0 1.57.41 3.1 1.19 4.45L2 22l6.82-1.79a9.8 9.8 0 0 0 4.69 1.19h.01c5.45 0 9.9-4.45 9.9-9.9 0-2.65-1.03-5.14-2.91-7.01Zm-7.02 15.1h-.01a8.1 8.1 0 0 1-4.13-1.13l-.29-.17-4.05 1.06 1.08-3.95-.19-.31a8.18 8.18 0 0 1-1.26-4.64c0-4.54 3.69-8.23 8.23-8.23 2.2 0 4.26.86 5.82 2.42a8.17 8.17 0 0 1 2.41 5.81c0 4.54-3.69 8.23-8.23 8.23Zm6.7-6.16c-.37-.18-2.18-1.08-2.52-1.2-.34-.12-.59-.18-.83.18-.25.37-.96 1.2-1.18 1.45-.22.25-.44.28-.81.09-.37-.18-1.55-.57-2.95-1.82-.9-.8-1.51-1.79-1.69-2.09-.18-.3-.02-.47.13-.62.14-.14.31-.35.47-.53.15-.18.2-.31.31-.51.1-.2.05-.38-.03-.53-.08-.15-.83-2.01-1.14-2.75-.3-.72-.6-.62-.83-.63h-.71c-.25 0-.65.09-.99.46-.34.37-1.3 1.27-1.3 3.1s1.33 3.6 1.52 3.85c.18.25 2.63 4.02 6.37 5.64.89.38 1.58.61 2.13.78.89.28 1.7.24 2.34.15.72-.11 2.18-.89 2.49-1.75.31-.86.31-1.6.22-1.75-.1-.15-.34-.24-.71-.42Z"/></svg>
+              Écrire sur WhatsApp
+            </a>
+            <a href="tel:+2250564123923" class="btn btn-dark">Appeler : +225 05 64 12 39 23</a>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom">Nom *</label>
+                <input id="nom" name="nom" type="text" placeholder="Kouamé" required autocomplete="family-name">
+              </div>
+              <div class="field">
+                <label for="prenom">Prénom *</label>
+                <input id="prenom" name="prenom" type="text" placeholder="Akissi" required autocomplete="given-name">
+              </div>
+            </div>
+            <div class="field" style="margin-top:14px">
+              <label for="tel">Téléphone *</label>
+              <input id="tel" name="tel" type="tel" placeholder="+225 07 00 00 00 00" required autocomplete="tel">
+            </div>
+            <div class="field" style="margin-top:14px">
+              <label for="msg">Message *</label>
+              <textarea id="msg" name="msg" placeholder="Bonjour, je souhaite inscrire mon enfant en 6ème pour la rentrée 2025..." required></textarea>
+            </div>
+            <div class="form-foot">
+              <button type="submit" class="btn btn-accent">Envoyer mon message →</button>
+              <span class="form-note">Réponse sous 3h • Lun–Sam</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="map-wrap reveal reveal-delay-1">
+          <div class="map-head">
+            <strong>📍 Grand Zia, Côte d'Ivoire</strong>
+            <span>Lun–Ven 7h30–17h00</span>
+          </div>
+          <div class="map-iframe">
+            <!-- Remplacer par l'iframe Google Maps exact -->
+            <iframe
+              title="Carte — Collège Privé Awéré, Grand Zia"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-6.25%2C5.70%2C-5.75%2C6.30&layer=mapnik&marker=6.00%2C-6.00"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-placeholder" id="mapPlaceholder" style="display:none">
+              <div style="background:#fff; border:1px solid var(--border); border-radius:16px; padding:16px; max-width:320px; box-shadow:var(--shadow-md)">
+                <div style="font-weight:700; color:var(--primary)">Grand Zia • Côte d'Ivoire</div>
+                <div style="font-size:13px; color:var(--muted); margin-top:4px">Carte interactive — remplacez l'iframe par l'adresse exacte de l'établissement.</div>
+                <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" class="btn btn-accent" style="width:100%; margin-top:12px">Obtenir l'itinéraire</a>
+              </div>
+            </div>
+          </div>
+          <div style="padding:14px 18px; display:flex; gap:12px; flex-wrap:wrap; align-items:center; background:#fff; border-top:1px solid var(--border)">
+            <span style="font-size:12px; font-weight:600; color:var(--muted); display:flex; gap:8px; align-items:center">📞 +225 05 64 12 39 23</span>
+            <span style="font-size:12px; font-weight:600; color:var(--muted);">•</span>
+            <span style="font-size:12px; font-weight:600; color:var(--muted)">Grand Zia</span>
+            <a href="https://www.google.com/maps/search/Grand+Zia+Côte+d'Ivoire" target="_blank" rel="noopener" style="margin-left:auto; font-size:13px; font-weight:700; color:var(--primary); text-decoration:underline; text-underline-offset:3px">Ouvrir dans Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA FINAL ==================== -->
+  <section class="cta">
+    <div class="container cta-inner reveal">
+      <span class="eyebrow dark" style="background:rgba(255,255,255,0.10); border-color:rgba(255,255,255,0.16)">Inscriptions ouvertes • Septembre 2025</span>
+      <h2>Offrez à votre enfant un avenir d'excellence.</h2>
+      <p>Les inscriptions pour la rentrée 2025 sont ouvertes. Rejoignez les familles qui ont déjà choisi l'exigence et la bienveillance.</p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap">
+        <a href="#contact" class="btn btn-accent">Demander des informations →</a>
+        <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" class="btn btn-ghost">Parler à l'administration</a>
+      </div>
+      <div style="margin-top:18px; font-size:13px; color:rgba(255,255,255,0.64)">✦ Réponse rapide sur WhatsApp • Places limitées par classe</div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="logo-box">CPA</div>
+            <div>
+              <div style="font-family:'Playfair Display',serif; font-weight:800; color:#fff; line-height:1.1">Collège Privé Awéré</div>
+              <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.62)">Grand Zia • Discipline • Forge • Excellence</div>
+            </div>
+          </div>
+          <p style="font-size:13.5px; line-height:1.7; color:rgba(255,255,255,0.68); max-width:360px">
+            Un établissement privé d'excellence à Grand Zia. Nous formons des élèves disciplinés, cultivés et prêts à réussir — de la 6ème à la 3ème.
+          </p>
+          <div class="socials" style="margin-top:16px">
+            <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+            <a href="tel:+2250564123923" aria-label="Téléphone">☎</a>
+            <a href="#galerie" aria-label="Galerie">◎</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Liens rapides</h4>
+          <div class="footer-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#classes">Classes</a>
+            <a href="#valeurs">Valeurs</a>
+            <a href="#professeurs">Professeurs</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <div style="display:grid; gap:12px; font-size:14px; color:rgba(255,255,255,0.72)">
+            <div style="display:flex; gap:10px; align-items:flex-start">
+              <span style="color:var(--accent)">📍</span>
+              <!-- Modifier l'adresse exacte ici -->
+              <span>Grand Zia, Côte d'Ivoire<br><span style="font-size:12px; opacity:0.7">Quartier à préciser — repère à compléter</span></span>
+            </div>
+            <div style="display:flex; gap:10px; align-items:center">
+              <span style="color:var(--accent)">📞</span>
+              <a href="tel:+2250564123923" style="color:#fff; font-weight:700">+225 05 64 12 39 23</a>
+            </div>
+            <div style="display:flex; gap:10px; align-items:center">
+              <span style="color:var(--accent)">🕗</span>
+              <span>Lun–Ven 7h30–17h00</span>
+            </div>
+            <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" class="btn btn-accent" style="margin-top:8px; width:fit-content; padding:10px 16px; font-size:13px">Écrire sur WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 Collège Privé Awéré. Tous droits réservés.</span>
+        <span>Grand Zia • Côte d'Ivoire • <span style="color:var(--accent)">Discipline • Forge • Excellence</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/2250564123923" target="_blank" rel="noopener" class="wa-float" aria-label="Écrire sur WhatsApp">
+    <span class="wa-tooltip">Besoin d'aide ? Écrivez-nous</span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.05 4.94A9.82 9.82 0 0 0 12.03 2C6.58 2 2.14 6.45 2.14 10.9c0 1.57.41 3.1 1.19 4.45L2 22l6.82-1.79a9.8 9.8 0 0 0 4.69 1.19h.01c5.45 0 9.9-4.45 9.9-9.9 0-2.65-1.03-5.14-2.91-7.01Zm-7.02 15.1h-.01a8.1 8.1 0 0 1-4.13-1.13l-.29-.17-4.05 1.06 1.08-3.95-.19-.31a8.18 8.18 0 0 1-1.26-4.64c0-4.54 3.69-8.23 8.23-8.23 2.2 0 4.26.86 5.82 2.42a8.17 8.17 0 0 1 2.41 5.81c0 4.54-3.69 8.23-8.23 8.23Zm6.7-6.16c-.37-.18-2.18-1.08-2.52-1.2-.34-.12-.59-.18-.83.18-.25.37-.96 1.2-1.18 1.45-.22.25-.44.28-.81.09-.37-.18-1.55-.57-2.95-1.82-.9-.8-1.51-1.79-1.69-2.09-.18-.3-.02-.47.13-.62.14-.14.31-.35.47-.53.15-.18.2-.31.31-.51.1-.2.05-.38-.03-.53-.08-.15-.83-2.01-1.14-2.75-.3-.72-.6-.62-.83-.63h-.71c-.25 0-.65.09-.99.46-.34.37-1.3 1.27-1.3 3.1s1.33 3.6 1.52 3.85c.18.25 2.63 4.02 6.37 5.64.89.38 1.58.61 2.13.78.89.28 1.7.24 2.34.15.72-.11 2.18-.89 2.49-1.75.31-.86.31-1.6.22-1.75-.1-.15-.34-.24-.71-.42Z"/></svg>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span style="width:22px; height:22px; border-radius:50%; background:#fff; color:var(--primary); display:grid; place-items:center; font-size:12px; font-weight:800">✓</span>
+    <span id="toastText">Message envoyé avec succès !</span>
+  </div>
+
+  <script>
+    // ========================================================
+    // COLLÈGE PRIVÉ AWÉRÉ — Interactions
+    // JS pur, commenté en français
+    // ========================================================
+
+    // ----- Menu burger -----
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(burger && mobileMenu){
+      burger.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        burger.classList.toggle('active', isOpen);
+        burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      // Fermer au clic sur un lien
+      mobileMenu.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          burger.classList.remove('active');
+          burger.setAttribute('aria-expanded','false');
+        });
+      });
+      // Fermer si clic dehors
+      document.addEventListener('click', (e) => {
+        if(!mobileMenu.contains(e.target) && !burger.contains(e.target)){
+          mobileMenu.classList.remove('open');
+          burger.classList.remove('active');
+        }
+      });
+    }
+
+    // ----- Apparition au scroll (IntersectionObserver) -----
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.14, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(el => io.observe(el));
+
+    // ----- Compteurs statistiques -----
+    const statsSection = document.getElementById('stats');
+    const counters = document.querySelectorAll('.stat-number');
+    let counted = false;
+    const countIo = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting && !counted){
+          counted = true;
+          counters.forEach(counter => {
+            const target = parseInt(counter.dataset.target, 10);
+            const suffix = counter.dataset.suffix || '';
+            let current = 0;
+            const duration = 1400;
+            const stepTime = 16;
+            const increment = target / (duration / stepTime);
+            const timer = setInterval(()=>{
+              current += increment;
+              if(current >= target){
+                current = target;
+                clearInterval(timer);
+              }
+              // Affichage sans décimale
+              counter.textContent = Math.floor(current) + suffix;
+            }, stepTime);
+          });
+          countIo.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.3});
+    if(statsSection) countIo.observe(statsSection);
+
+    // ----- Accordéon FAQ -----
+    document.querySelectorAll('.faq-item').forEach(item=>{
+      const btn = item.querySelector('.faq-q');
+      btn.addEventListener('click', ()=>{
+        const isOpen = item.classList.contains('open');
+        // Fermer tous (comportement accordéon exclusif)
+        document.querySelectorAll('.faq-item').forEach(i=>{
+          i.classList.remove('open');
+          i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          i.querySelector('.faq-icon').textContent = '+';
+        });
+        // Ouvrir celui cliqué s'il était fermé
+        if(!isOpen){
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded','true');
+          item.querySelector('.faq-icon').textContent = '×';
+        }
+      });
+    });
+    // Initialiser l'icône du premier ouvert
+    document.querySelectorAll('.faq-item.open .faq-icon').forEach(ic=> ic.textContent='×');
+
+    // ----- Galerie : lightbox -----
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+    document.querySelectorAll('.gallery-item').forEach(item=>{
+      item.addEventListener('click', ()=>{
+        const src = item.dataset.img || item.querySelector('img').src;
+        lightboxImg.src = src;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden','false');
+        document.body.style.overflow='hidden';
+      });
+    });
+    function closeLightbox(){
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden','true');
+      document.body.style.overflow='';
+    }
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e)=>{
+      if(e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+
+    // ----- Formulaire de contact -----
+    const form = document.getElementById('contactForm');
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toastText');
+    function showToast(msg, isError=false){
+      toastText.textContent = msg;
+      toast.style.background = isError ? '#b42318' : 'var(--primary)';
+      toast.classList.add('show');
+      setTimeout(()=> toast.classList.remove('show'), 3200);
+    }
+    if(form){
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const data = new FormData(form);
+        const nom = (data.get('nom')||'').toString().trim();
+        const prenom = (data.get('prenom')||'').toString().trim();
+        const tel = (data.get('tel')||'').toString().trim();
+        const msg = (data.get('msg')||'').toString().trim();
+        if(!nom || !prenom || !tel || !msg){
+          showToast('Veuillez remplir tous les champs obligatoires.', true);
+          return;
+        }
+        if(tel.replace(/\D/g,'').length < 8){
+          showToast('Veuillez entrer un numéro de téléphone valide.', true);
+          return;
+        }
+        // Simulation d'envoi — redirige vers WhatsApp avec message pré-rempli
+        const text = `Bonjour Collège Privé Awéré, je suis ${prenom} ${nom} (${tel}). ${msg}`;
+        const waUrl = `https://wa.me/2250564123923?text=${encodeURIComponent(text)}`;
+        showToast(`Merci ${prenom} ! Ouverture de WhatsApp...`);
+        form.reset();
+        // Ouvrir WhatsApp après un court délai
+        setTimeout(()=> window.open(waUrl, '_blank', 'noopener'), 900);
+      });
+    }
+
+    // ----- Effet header au scroll (optionnel : ombre) -----
+    const navbar = document.querySelector('.navbar');
+    let lastY = 0;
+    window.addEventListener('scroll', ()=>{
+      const y = window.scrollY;
+      if(y > 10) navbar.style.boxShadow = '0 8px 24px rgba(0,0,0,0.18)';
+      else navbar.style.boxShadow = 'none';
+      lastY = y;
+    }, {passive:true});
+
+    // ----- Gestion fallback map (si iframe bloquée) -----
+    const mapIframe = document.querySelector('.map-iframe iframe');
+    if(mapIframe){
+      mapIframe.addEventListener('error', ()=>{
+        document.getElementById('mapPlaceholder').style.display='grid';
+      });
+      // Petit timeout de test
+      setTimeout(()=>{
+        // si l'iframe ne charge pas visuellement, on garde le placeholder caché
+      }, 2000);
+    }
+
+    // ----- Accessibilité : focus visible -----
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Tab') document.body.classList.add('keyboard-nav');
+    });
+  </script>
+</body>
+</html>
